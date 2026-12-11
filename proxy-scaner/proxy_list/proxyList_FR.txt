@@ -1,3 +1,12 @@
+172.233.244.249,74,FR,Akamai Connected Cloud
+172.233.244.249,386,FR,Akamai Connected Cloud
+172.233.244.249,443,FR,Akamai Connected Cloud
+172.233.244.249,486,FR,Akamai Connected Cloud
+172.233.244.249,4399,FR,Akamai Connected Cloud
+172.233.244.249,9377,FR,Akamai Connected Cloud
+172.233.244.249,12306,FR,Akamai Connected Cloud
+172.233.244.249,20205,FR,Akamai Connected Cloud
+172.233.244.249,32225,FR,Akamai Connected Cloud
 31.56.146.206,2053,FR,AS56971 Cloud
 31.59.120.124,2053,FR,AS56971 Cloud
 31.56.146.206,2080,FR,AS56971 Cloud
