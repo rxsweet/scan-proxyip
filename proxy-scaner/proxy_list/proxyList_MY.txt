@@ -2,4 +2,3 @@
 111.90.143.113,20205,MY,Shinjiru Technology Sdn Bhd
 111.90.143.113,443,MY,Shinjiru Technology Sdn Bhd
 111.90.143.113,74,MY,Shinjiru Technology Sdn Bhd
-58.27.117.24,443,MY,TM TECHNOLOGY SERVICES SDN. BHD.

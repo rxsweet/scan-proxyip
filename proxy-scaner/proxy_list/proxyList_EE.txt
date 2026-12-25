@@ -1,8 +1,8 @@
-38.180.216.120,443,EE,Aktsiaselts WaveCom
 38.180.164.182,443,EE,Aktsiaselts WaveCom
+38.180.216.120,443,EE,Aktsiaselts WaveCom
+80.79.123.93,443,EE,Aktsiaselts WaveCom
 80.79.123.100,443,EE,Aktsiaselts WaveCom
 176.97.74.41,2053,EE,Aktsiaselts WaveCom
-80.79.123.93,443,EE,Aktsiaselts WaveCom
 176.97.74.41,8443,EE,Aktsiaselts WaveCom
 138.124.4.70,443,EE,Baykov Ilya Sergeevich
 45.12.28.95,443,EE,Brainoza OU
